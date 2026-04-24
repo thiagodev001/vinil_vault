@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "artista": "Irmãos da Estrada",
+    "album": "Não tenho Inveja",
+    "ano": 1960,
+    "preco": "195,00",
+    "estado": "NM (Como novo)",
+    "foto_frente": "irmaos_frente.jpg",
+    "foto_verso": "irmaos_verso.jpg"
+  },
+  {
+    "id": 2,
+    "artista": "Grande Rodeio",
+    "album": "Grande Rodeio",
+    "ano": 1975,
+    "preco": "135,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "grande_frente.jpg",
+    "foto_verso": "grande_verso.jpg"
+  },
+  {
+    "id": 3,
+    "artista": "Mensageiro e Mexicano",
+    "album": "Sonho de Amor",
+    "ano": 1971,
+    "preco": "220,00",
+    "estado": "VG (Bom)",
+    "foto_frente": "mens_frente.jpg",
+    "foto_verso": "mens_verso.jpg"
+  },
+  {
+    "id": 4,
+    "artista": "Anacleto Rosas JR",
+    "album": "Os Dois Turunas",
+    "ano": 1976,
+    "preco": "195,00",
+    "estado": "M (Lacre original)",
+    "foto_frente": "ana_frente.jpg",
+    "foto_verso": "ana_verso.jpg"
+  },
+  {
+    "id": 5,
+    "artista": "Cesar & Paulinho",
+    "album": "Venha me dar suas maos",
+    "ano": 1977,
+    "preco": "430,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "cesar_frente.jpg",
+    "foto_verso": "cesar_verso.jpg"
+  },
+  {
+    "id": 6,
+    "artista": "Silveira & Silveirinha",
+    "album": "Berrante da Meia Noite",
+    "ano": 1977,
+    "preco": "145,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "silveira_frente.jpg",
+    "foto_verso": "silveira_verso.jpg"
+  },
+  {
+    "id": 7,
+    "artista": "Leoncio e Leonel",
+    "album": "Bandeira Branca",
+    "ano": 1977,
+    "preco": "395,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "leoncio_frente.jpg",
+    "foto_verso": "leoncio_verso.jpg"
+  },
+  {
+    "id": 8,
+    "artista": "Bate Pé e Catireiro",
+    "album": "Os Campeões do Catira",
+    "ano": 1977,
+    "preco": "720,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "bate_frente.jpg",
+    "foto_verso": "bate_verso.jpg"
+  },
+  {
+    "id": 9,
+    "artista": "Os Atuais",
+    "album": "Vol 4",
+    "ano": 1977,
+    "preco": "590,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "atuais_frente.jpg",
+    "foto_verso": "atuais_verso.jpg"
+  },
+  {
+    "id": 10,
+    "artista": "Miguelzinho no Fandango",
+    "album": "Miguel Lima",
+    "ano": 1977,
+    "preco": "140,00",
+    "estado": "VG+ (Muito bom)",
+    "foto_frente": "miguel_frente.jpg",
+    "foto_verso": "miguel_verso.jpg"
+  }
+
+]
